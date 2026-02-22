@@ -1,0 +1,152 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Meta Builder - AI-powered App Creation Assistant",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create a chat interface where users can describe apps they want to build using natural language",
+      "acceptanceCriteria": [
+        "Users can type natural language messages describing the app they want to build",
+        "Chat interface displays conversation history between user and assistant",
+        "Interface supports back-and-forth clarifying questions like the current system",
+        "Messages are clearly distinguished between user and assistant"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ChatInterface.tsx",
+          "operation": "create",
+          "description": "Create main chat interface component with message display, input area, and conversation history. Display user and assistant messages distinctly with appropriate styling using warm earth tones from the design theme."
+        },
+        {
+          "path": "frontend/src/components/ChatMessage.tsx",
+          "operation": "create",
+          "description": "Create reusable message component that renders individual chat messages with sender identification (user vs assistant), timestamp, and proper styling to distinguish between message types."
+        },
+        {
+          "path": "frontend/src/components/ChatInput.tsx",
+          "operation": "create",
+          "description": "Create chat input component with textarea for natural language input, send button, and keyboard shortcuts (Enter to send). Include character count and input validation."
+        },
+        {
+          "path": "frontend/src/hooks/useChat.ts",
+          "operation": "create",
+          "description": "Create React hook to manage chat state including message history, sending messages, receiving responses, and maintaining conversation context. Handle loading states for assistant responses."
+        },
+        {
+          "path": "frontend/src/pages/ChatPage.tsx",
+          "operation": "create",
+          "description": "Create main chat page that composes ChatInterface, manages layout, and integrates the generated hero background image from frontend/public/assets/generated/hero-background.dim_1920x1080.png as a backdrop element. Wire the AI chat icon from frontend/public/assets/generated/ai-chat-icon.dim_128x128.png into the header or branding area."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wire ChatPage into the application router as the main route, making it the landing page for the app creation assistant interface."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Build frontend to display and download generated full-stack applications based on user specifications from chat",
+      "acceptanceCriteria": [
+        "Users can download or deploy the generated code"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/GeneratedAppPreview.tsx",
+          "operation": "create",
+          "description": "Create component to preview generated application details including file structure, tech stack (Motoko backend + React frontend), and summary of generated features. Display when app generation is complete."
+        },
+        {
+          "path": "frontend/src/components/DownloadButton.tsx",
+          "operation": "create",
+          "description": "Create download button component that packages and downloads generated application code as a zip file. Include visual feedback during packaging process."
+        },
+        {
+          "path": "frontend/src/hooks/useAppGeneration.ts",
+          "operation": "create",
+          "description": "Create React hook to manage app generation lifecycle including triggering generation from chat context, tracking generation progress, receiving generated code from backend, and handling download preparation."
+        },
+        {
+          "path": "frontend/src/pages/ChatPage.tsx",
+          "operation": "modify",
+          "description": "Integrate GeneratedAppPreview and DownloadButton components into ChatPage. Display preview panel when generation completes, allowing users to review and download their generated app without leaving the chat interface."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Optimize frontend architecture and interactions to make the app generation process feel faster and more responsive",
+      "acceptanceCriteria": [
+        "Chat responses appear quickly without noticeable lag",
+        "UI interactions feel snappy and immediate",
+        "Loading states are minimal and non-blocking where possible"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/LoadingIndicator.tsx",
+          "operation": "create",
+          "description": "Create optimized loading indicator component with smooth animations and minimal footprint. Use for non-blocking loading states during assistant thinking time."
+        },
+        {
+          "path": "frontend/src/hooks/useChat.ts",
+          "operation": "modify",
+          "description": "Optimize message handling with debouncing, optimistic UI updates (show user message immediately), and streaming-like response display. Implement efficient state management to minimize re-renders."
+        },
+        {
+          "path": "frontend/src/hooks/useAppGeneration.ts",
+          "operation": "modify",
+          "description": "Add progressive loading states and chunked data handling to make generation feel faster. Show incremental progress updates rather than blocking until complete. Implement efficient data fetching patterns."
+        },
+        {
+          "path": "frontend/src/components/ChatInterface.tsx",
+          "operation": "modify",
+          "description": "Optimize rendering performance using React.memo for message components, virtualized scrolling for long conversation histories, and lazy loading for off-screen elements. Ensure smooth scrolling and instant input responsiveness."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Design modern, clean UI with warm earth tones, geometric patterns, and sans-serif typography emphasizing speed and efficiency",
+      "acceptanceCriteria": [
+        "UI uses consistent color palette with warm earth tones",
+        "Typography is clean and readable with modern sans-serif fonts",
+        "Layout emphasizes clarity and ease of use",
+        "Visual design conveys speed and responsiveness",
+        "Interface feels polished and professional"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Configure Tailwind with custom color palette featuring warm earth tones (terracotta, amber, sage green) and cream backgrounds. Define custom spacing, shadows, and transition settings optimized for perceived speed."
+        },
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Define global typography using modern sans-serif fonts (system font stack or Google Fonts). Set up base styles for headings, body text, and UI elements. Include CSS custom properties for theme colors and geometric pattern backgrounds."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create main layout component with consistent header, content area, and spacing. Apply geometric pattern accents using CSS or SVG backgrounds. Ensure responsive design that maintains visual hierarchy across screen sizes."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wrap application routes with Layout component to ensure consistent visual theme throughout the app. Apply theme-specific styling and ensure proper integration of design system."
+        },
+        {
+          "path": "frontend/src/components/ChatInterface.tsx",
+          "operation": "modify",
+          "description": "Apply theme colors, typography, and geometric pattern accents to chat interface. Use terracotta/amber for assistant messages, sage green accents for user messages, cream backgrounds, and ensure visual hierarchy emphasizes speed and clarity."
+        },
+        {
+          "path": "frontend/src/components/ChatMessage.tsx",
+          "operation": "modify",
+          "description": "Style message bubbles with theme colors, proper spacing, shadows, and typography. Apply subtle geometric decorative elements that align with the overall design theme."
+        }
+      ]
+    }
+  ]
+}

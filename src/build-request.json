@@ -1,0 +1,161 @@
+{
+  "kind": "build_request",
+  "title": "Build AI-powered app creation assistant with chat interface",
+  "projectName": "Meta Builder",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a chat interface where users can describe apps they want to build using natural language, similar to a conversational AI assistant",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-1",
+          "msg-2",
+          "msg-3",
+          "msg-4",
+          "msg-5",
+          "msg-6"
+        ],
+        "quotes": [
+          "create me an app that can create apps just like you",
+          "make it just like you but a better and faster version of you",
+          "natural language chat interface for describing apps"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Users can type natural language messages describing the app they want to build",
+        "Chat interface displays conversation history between user and assistant",
+        "Interface supports back-and-forth clarifying questions like the current system",
+        "Messages are clearly distinguished between user and assistant"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Implement AI assistant logic that interprets user requests for app creation and generates appropriate responses, asking clarifying questions when needed",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1",
+          "msg-2",
+          "msg-6"
+        ],
+        "quotes": [
+          "create me an app that can create apps just like you",
+          "AI assistant that generates full-stack applications"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Assistant can parse natural language descriptions of apps",
+        "Assistant asks clarifying questions when requirements are ambiguous",
+        "Assistant confirms understanding before generating apps",
+        "Assistant maintains conversation context across multiple messages"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Build a system that generates full-stack applications with Motoko backend and React frontend based on user specifications from the chat",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-6"
+        ],
+        "quotes": [
+          "AI-powered generation of full-stack applications (Motoko backend + React frontend)"
+        ]
+      },
+      "acceptanceCriteria": [
+        "System generates Motoko backend code based on app requirements",
+        "System generates React frontend code with TypeScript and Tailwind CSS",
+        "Generated apps are functional and deployable",
+        "Users can download or deploy the generated code"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Optimize the architecture and response times to make the app generation process faster and more responsive than the current system",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-4",
+          "msg-5",
+          "msg-6"
+        ],
+        "quotes": [
+          "make it just like you but a better and faster version of you cuz you are slow",
+          "Optimized architecture focused on speed and responsiveness"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Chat responses appear quickly without noticeable lag",
+        "App generation completes faster than baseline system",
+        "UI interactions feel snappy and immediate",
+        "Loading states are minimal and non-blocking where possible"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Support generation of the same wide range of application types as the current system, including web apps, games, dashboards, business tools, and data applications",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-1",
+          "msg-2",
+          "msg-6"
+        ],
+        "quotes": [
+          "Should it handle the same range I do (any web app idea)",
+          "Support for the same wide range of app types I can build"
+        ]
+      },
+      "acceptanceCriteria": [
+        "System can generate todo list applications",
+        "System can generate simple games",
+        "System can generate dashboard applications",
+        "System can generate business tools and forms",
+        "System handles diverse app categories without limitations"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Design a modern, clean user interface with a cohesive visual theme that uses warm earth tones (terracotta, amber, sage green) with cream backgrounds, geometric patterns, and sans-serif typography to create an inviting, professional feel that emphasizes speed and efficiency",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5",
+          "msg-6"
+        ]
+      },
+      "acceptanceCriteria": [
+        "UI uses consistent color palette with warm earth tones",
+        "Typography is clean and readable with modern sans-serif fonts",
+        "Layout emphasizes clarity and ease of use",
+        "Visual design conveys speed and responsiveness",
+        "Interface feels polished and professional"
+      ]
+    }
+  ],
+  "constraints": [
+    "Must use Motoko for backend generation",
+    "Must use React with TypeScript for frontend generation",
+    "Must maintain single-actor architecture for generated backends",
+    "Cannot use external AI service integrations for the generation logic",
+    "Must work within Internet Computer platform constraints"
+  ],
+  "nonGoals": [
+    "Visual drag-and-drop app builder interface",
+    "Form-based app specification with dropdowns",
+    "Multi-user collaboration features",
+    "Version control or git integration",
+    "Ability to edit generated code within the interface",
+    "Real-time collaborative editing",
+    "Integration with external deployment platforms"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Abstract geometric background with overlapping shapes in warm earth tones suggesting speed and creation (hero-background.dim_1920x1080.png)",
+      "Simple icon of a chat bubble with sparkles representing AI assistance (ai-chat-icon.dim_128x128.png)"
+    ],
+    "edits": []
+  }
+}

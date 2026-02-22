@@ -1,0 +1,16 @@
+{
+  "frontend/src/App.tsx": "Main application component that sets up routing with TanStack Router, wraps the app with ThemeProvider for dark mode support, and renders the Layout with ChatPage as the default route.",
+  "frontend/src/pages/ChatPage.tsx": "Main chat page that displays the hero background image, renders the ChatInterface component, and conditionally shows the GeneratedAppPreview panel when an app is generated.",
+  "frontend/src/components/Layout.tsx": "Application layout component with header (featuring AI chat icon and branding), main content area, and footer with attribution link to caffeine.ai including proper UTM tracking.",
+  "frontend/src/components/ChatInterface.tsx": "Core chat interface component that displays conversation history with auto-scrolling, welcome screen with example prompts, loading indicators, and the chat input area with geometric accent styling.",
+  "frontend/src/components/ChatMessage.tsx": "Individual chat message component that renders user and assistant messages with distinct styling, avatars (AI icon for assistant, user icon for user), and timestamps.",
+  "frontend/src/components/ChatInput.tsx": "Chat input component with auto-resizing textarea, character count, keyboard shortcuts (Enter to send, Shift+Enter for new line), and send button with gradient styling.",
+  "frontend/src/components/LoadingIndicator.tsx": "Animated loading indicator with three bouncing dots in terracotta, amber, and sage colors to show AI thinking state.",
+  "frontend/src/components/GeneratedAppPreview.tsx": "Preview panel component that displays generated app details including name, description, tech stack, file structure, features list, and integrates the download button.",
+  "frontend/src/components/DownloadButton.tsx": "Download button component that simulates packaging the generated app and triggers a download with loading state and toast notifications.",
+  "frontend/src/hooks/useChat.ts": "Custom React hook that manages chat state including message history, sending messages with optimistic updates, simulating AI responses with contextual content based on user input.",
+  "frontend/src/hooks/useAppGeneration.ts": "Custom React hook that manages app generation state, simulates the generation process, and provides the generated app data structure with files, features, and tech stack information.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for backend integration, currently includes useGreeting hook as an example of how to fetch data from the Motoko backend.",
+  "frontend/src/index.css": "Global styles with OKLCH color system featuring warm earth tones (terracotta, amber, sage) for both light and dark modes, custom scrollbar styling, and utility classes for geometric patterns.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom color palette (terracotta, amber, sage), Inter font family, custom border radius, box shadows including glow effects, and custom animations for smooth interactions."
+}

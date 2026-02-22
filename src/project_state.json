@@ -1,0 +1,99 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Meta app-builder: An AI-powered application that creates full-stack web apps from natural language descriptions, designed to be faster and more responsive than the current system. Uses chat interface for app requests and generates Motoko backend + React frontend applications.",
+  "architectural_notes": [
+    "Chat-based interface for natural language app requests",
+    "Full-stack generation: Motoko backend + React frontend",
+    "Focus on performance optimization for faster response times",
+    "Meta-architecture: app-builder that creates app-builders"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Abstract geometric background with overlapping shapes in warm earth tones suggesting speed and creation (hero-background.dim_1920x1080.png)\n- Simple icon of a chat bubble with sparkles representing AI assistance (ai-chat-icon.dim_128x128.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-chat-interface-where-users-can-describe-apps-they-want-to-build-using-natural-language-similar-to-a-conversational-ai-assistant",
+      "title": "Create a chat interface where users can describe apps they want to build using natural language, similar to a conversational AI assistant",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-a-system-that-generates-full-stack-applications-with-motoko-backend-and-react-frontend-based-on-user-specifications-from-the-chat",
+      "title": "Build a system that generates full-stack applications with Motoko backend and React frontend based on user specifications from the chat",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-optimize-the-architecture-and-response-times-to-make-the-app-generation-process-faster-and-more-responsive-than-the-current-system",
+      "title": "Optimize the architecture and response times to make the app generation process faster and more responsive than the current system",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-modern-clean-user-interface-with-a-cohesive-visual-theme-that-uses-warm-earth-tones-terracotta-amber-sage-green-with-cream-backgrounds-geometric-patterns-and-sans-serif-typography-to-create-an-inviting-professional-feel-that-emphasizes-speed-and-efficiency",
+      "title": "Design a modern, clean user interface with a cohesive visual theme that uses warm earth tones (terracotta, amber, sage green) with cream backgrounds, geometric patterns, and sans-serif typography to create an inviting, professional feel that emphasizes speed and efficiency",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Natural language chat interface for describing apps",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "AI-powered full-stack app generation (Motoko + React)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Optimized architecture for speed and responsiveness",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Modern, clean UI with snappy feel",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-5",
+      "summary": "Support for wide range of app types (like current system)",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Implement AI assistant logic that interprets user requests for app creation and generates appropriate responses, asking clarifying questions when needed",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Support generation of the same wide range of application types as the current system, including web apps, games, dashboards, business tools, and data applications",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "status": "pending"
+    }
+  ],
+  "projectName": "AI App Builder",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
